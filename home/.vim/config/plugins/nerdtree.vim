@@ -63,6 +63,6 @@ augroup vim_config
      \ exe "normal! g`\"" |
      \ endif
   autocmd WinEnter * call s:CloseIfOnlyNerdTreeLeft()
-  autocmd BufEnter * call s:CloseIfOnlyQuickfixLeft()
+  " try to find ALE flicker: autocmd BufEnter * call s:CloseIfOnlyQuickfixLeft()
 augroup END
 
