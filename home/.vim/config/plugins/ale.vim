@@ -46,9 +46,9 @@ let g:ale_linter_aliases = {
 
 let g:ale_fixers = {
 \   'css':             [ 'oxfmt' ],
-\   'javascript':      [ 'oxfmt', 'eslint' ],
-\   'javascriptreact': [ 'oxfmt', 'eslint' ],
-\   'typescript':      [ 'eslint', 'oxfmt' ],
+\   'javascript':      [ 'eslint' ],
+\   'javascriptreact': [ 'eslint' ],
+\   'typescript':      [ 'eslint' ],
 \   'json':            [ 'oxfmt' ],
 \   'jsonc':           [ 'oxfmt' ],
 \   'terraform':       [ 'terraform' ],
@@ -104,11 +104,7 @@ let g:ale_pattern_options = {
 \       'yaml' : [],
 \       'json' : [ 'biome' ],
 \     })
-\   },
-\   '/consent-management/central-app/': {
-\     'ale_fix_on_save': 1,
-\     'ale_fixers': use_oxfmt
-\   },
+\   }
 \ }
 
 " SH (https://www.shellcheck.net/)
