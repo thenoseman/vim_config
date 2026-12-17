@@ -68,6 +68,12 @@
       "initializationOptions": {
         "locale": "de"
       }
+    },
+    "oxyaml": {
+      "command": "oxyaml",
+      "args": ["lsp"],
+      "filetypes": ["yaml"],
+      "rootPatterns": [".git", ".yaml-language-server"]
     }
   },
   "redhat.telemetry.enabled": false,
